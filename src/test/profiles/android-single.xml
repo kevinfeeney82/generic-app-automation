@@ -10,7 +10,7 @@
         <parameter name="platform" value="Android" />
         <parameter name="device" value="Pixel [8910]" />
         <classes>
-            <class name="com.icabbi.passenger.app.tests.LoginTest"></class>
+            <class name="com.project.passenger.app.tests.LoginTest"></class>
         </classes>
     </test>
 

@@ -6,7 +6,7 @@
     <!--        <parameter name="platform" value="Android" />-->
     <!--        <parameter name="device" value="Pixel 6" />-->
     <!--        <classes>-->
-    <!--            <class name="com.icabbi.passenger.app.tests.BookingTest"></class>-->
+    <!--            <class name="com.project.passenger.app.tests.BookingTest"></class>-->
     <!--        </classes>-->
     <!--    </test>-->
     <!--    <test name="CreditCardTest">-->
@@ -14,7 +14,7 @@
     <!--        <parameter name="platform" value="Android" />-->
     <!--        <parameter name="device" value="Pixel 6" />-->
     <!--        <classes>-->
-    <!--            <class name="com.icabbi.passenger.app.tests.CreditCardTest"></class>-->
+    <!--            <class name="com.project.passenger.app.tests.CreditCardTest"></class>-->
     <!--        </classes>-->
     <!--    </test>-->
     <!--    <test name="FavouritesTest">-->
@@ -22,7 +22,7 @@
     <!--        <parameter name="platform" value="Android" />-->
     <!--        <parameter name="device" value="Pixel 6" />-->
     <!--        <classes>-->
-    <!--            <class name="com.icabbi.passenger.app.tests.FavouritesTest"></class>-->
+    <!--            <class name="com.project.passenger.app.tests.FavouritesTest"></class>-->
     <!--        </classes>-->
     <!--    </test>-->
     <test name="HomeTest">
@@ -30,7 +30,7 @@
         <parameter name="platform" value="Android" />
         <parameter name="device" value="Pixel 6" />
         <classes>
-            <class name="com.icabbi.passenger.app.tests.HomeTest"/>
+            <class name="com.project.passenger.app.tests.HomeTest"/>
         </classes>
     </test>
 <!--    <test name="HomeTest">-->
@@ -38,7 +38,7 @@
 <!--        <parameter name="platform" value="iOS" />-->
 <!--        <parameter name="device" value="iPhone 13" />-->
 <!--        <classes>-->
-<!--            <class name="com.icabbi.passenger.app.tests.HomeTest"></class>-->
+<!--            <class name="com.project.passenger.app.tests.HomeTest"></class>-->
 <!--        </classes>-->
 <!--    </test>-->
     <!--    <test name="LoginTest">-->
@@ -46,7 +46,7 @@
     <!--        <parameter name="platform" value="Android" />-->
     <!--        <parameter name="device" value="Pixel 6" />-->
     <!--        <classes>-->
-    <!--            <class name="com.icabbi.passenger.app.tests.LoginTest"></class>-->
+    <!--            <class name="com.project.passenger.app.tests.LoginTest"></class>-->
     <!--        </classes>-->
     <!--    </test>-->
     <!--    <test name="LogoutTest">-->
@@ -54,7 +54,7 @@
     <!--        <parameter name="platform" value="Android" />-->
     <!--        <parameter name="device" value="Pixel 6" />-->
     <!--        <classes>-->
-    <!--            <class name="com.icabbi.passenger.app.tests.LogoutTest"></class>-->
+    <!--            <class name="com.project.passenger.app.tests.LogoutTest"></class>-->
     <!--        </classes>-->
     <!--    </test>-->
     <!--    <test name="MultiLanguageTest">-->
@@ -62,7 +62,7 @@
     <!--        <parameter name="platform" value="Android" />-->
     <!--        <parameter name="device" value="Pixel 6" />-->
     <!--        <classes>-->
-    <!--            <class name="com.icabbi.passenger.app.tests.MultiLanguageTest"></class>-->
+    <!--            <class name="com.project.passenger.app.tests.MultiLanguageTest"></class>-->
     <!--        </classes>-->
     <!--    </test>-->
     <!--    <test name="MyTripsTest">-->
@@ -70,7 +70,7 @@
     <!--        <parameter name="platform" value="Android" />-->
     <!--        <parameter name="device" value="Pixel 6" />-->
     <!--        <classes>-->
-    <!--            <class name="com.icabbi.passenger.app.tests.MyTripsTest"></class>-->
+    <!--            <class name="com.project.passenger.app.tests.MyTripsTest"></class>-->
     <!--        </classes>-->
     <!--</test>-->
 </suite>

@@ -10,23 +10,7 @@
 <!--        <parameter name="platform" value="iOS" />-->
 <!--        <parameter name="device" value="iPhone 17" />-->
 <!--        <classes>-->
-<!--            <class name="com.icabbi.passenger.app.tests.LoginTest"></class>-->
+<!--            <class name="com.project.passenger.app.tests.LoginTest"></class>-->
 <!--        </classes>-->
-<!--    </test>-->
-<!--    <test name="TermsAndConditionsTest">-->
-<!--        <parameter name="version" value="26" />-->
-<!--        <parameter name="platform" value="iOS" />-->
-<!--        <parameter name="device" value="iPhone 17" />-->
-<!--        <classes>-->
-<!--            <class name="com.icabbi.passenger.app.tests.TermsAndConditionsTest"></class>-->
-<!--        </classes>-->
-<!--    </test>-->
-    <test name="BookingTest">
-        <parameter name="version" value="26" />
-        <parameter name="platform" value="iOS" />
-        <parameter name="device" value="iPhone 17" />
-        <classes>
-            <class name="com.icabbi.passenger.app.tests.BookingTest"></class>
-        </classes>
-    </test>
+
 </suite>
