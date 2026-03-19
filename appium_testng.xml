@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="5" name="Mobile" parallel="tests">
+    <!--    <test name="BookingTest">-->
+    <!--        <parameter name="version" value="13" />-->
+    <!--        <parameter name="platform" value="Android" />-->
+    <!--        <parameter name="device" value="Pixel 6" />-->
+    <!--        <classes>-->
+    <!--            <class name="com.icabbi.passenger.app.tests.BookingTest"></class>-->
+    <!--        </classes>-->
+    <!--    </test>-->
+    <!--    <test name="CreditCardTest">-->
+    <!--        <parameter name="version" value="13" />-->
+    <!--        <parameter name="platform" value="Android" />-->
+    <!--        <parameter name="device" value="Pixel 6" />-->
+    <!--        <classes>-->
+    <!--            <class name="com.icabbi.passenger.app.tests.CreditCardTest"></class>-->
+    <!--        </classes>-->
+    <!--    </test>-->
+    <!--    <test name="FavouritesTest">-->
+    <!--        <parameter name="version" value="13" />-->
+    <!--        <parameter name="platform" value="Android" />-->
+    <!--        <parameter name="device" value="Pixel 6" />-->
+    <!--        <classes>-->
+    <!--            <class name="com.icabbi.passenger.app.tests.FavouritesTest"></class>-->
+    <!--        </classes>-->
+    <!--    </test>-->
+    <test name="HomeTest">
+        <parameter name="version" value="13" />
+        <parameter name="platform" value="Android" />
+        <parameter name="device" value="Pixel 6" />
+        <classes>
+            <class name="com.icabbi.passenger.app.tests.HomeTest"/>
+        </classes>
+    </test>
+<!--    <test name="HomeTest">-->
+<!--        <parameter name="version" value="15" />-->
+<!--        <parameter name="platform" value="iOS" />-->
+<!--        <parameter name="device" value="iPhone 13" />-->
+<!--        <classes>-->
+<!--            <class name="com.icabbi.passenger.app.tests.HomeTest"></class>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <!--    <test name="LoginTest">-->
+    <!--        <parameter name="version" value="13" />-->
+    <!--        <parameter name="platform" value="Android" />-->
+    <!--        <parameter name="device" value="Pixel 6" />-->
+    <!--        <classes>-->
+    <!--            <class name="com.icabbi.passenger.app.tests.LoginTest"></class>-->
+    <!--        </classes>-->
+    <!--    </test>-->
+    <!--    <test name="LogoutTest">-->
+    <!--        <parameter name="version" value="13" />-->
+    <!--        <parameter name="platform" value="Android" />-->
+    <!--        <parameter name="device" value="Pixel 6" />-->
+    <!--        <classes>-->
+    <!--            <class name="com.icabbi.passenger.app.tests.LogoutTest"></class>-->
+    <!--        </classes>-->
+    <!--    </test>-->
+    <!--    <test name="MultiLanguageTest">-->
+    <!--        <parameter name="version" value="13" />-->
+    <!--        <parameter name="platform" value="Android" />-->
+    <!--        <parameter name="device" value="Pixel 6" />-->
+    <!--        <classes>-->
+    <!--            <class name="com.icabbi.passenger.app.tests.MultiLanguageTest"></class>-->
+    <!--        </classes>-->
+    <!--    </test>-->
+    <!--    <test name="MyTripsTest">-->
+    <!--        <parameter name="version" value="13" />-->
+    <!--        <parameter name="platform" value="Android" />-->
+    <!--        <parameter name="device" value="Pixel 6" />-->
+    <!--        <classes>-->
+    <!--            <class name="com.icabbi.passenger.app.tests.MyTripsTest"></class>-->
+    <!--        </classes>-->
+    <!--</test>-->
+</suite>

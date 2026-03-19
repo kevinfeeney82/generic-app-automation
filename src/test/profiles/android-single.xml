@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="5" name="Passenger App 3.0 Android single" parallel="tests">
+    <parameter name="project" value="Passenger App 3.0 Android single" />
+    <parameter name="testRail" value="0" />
+    <parameter name="platform" value="Android" />
+    <parameter name="retry" value="0" />
+    <test name="LoginTest">
+        <parameter name="version" value="14" />
+        <parameter name="platform" value="Android" />
+        <parameter name="device" value="Pixel [8910]" />
+        <classes>
+            <class name="com.icabbi.passenger.app.tests.LoginTest"></class>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="5" name="Passenger App 3.0 iOS single" parallel="tests">
+    <parameter name="project" value="Passenger App 3.0 iOS single" />
+    <parameter name="testRail" value="0" />
+    <parameter name="platform" value="iOS" />
+    <parameter name="retry" value="0" />
+<!--    <test name="LoginTest">-->
+<!--        <parameter name="version" value="26" />-->
+<!--        <parameter name="platform" value="iOS" />-->
+<!--        <parameter name="device" value="iPhone 17" />-->
+<!--        <classes>-->
+<!--            <class name="com.icabbi.passenger.app.tests.LoginTest"></class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test name="TermsAndConditionsTest">-->
+<!--        <parameter name="version" value="26" />-->
+<!--        <parameter name="platform" value="iOS" />-->
+<!--        <parameter name="device" value="iPhone 17" />-->
+<!--        <classes>-->
+<!--            <class name="com.icabbi.passenger.app.tests.TermsAndConditionsTest"></class>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <test name="BookingTest">
+        <parameter name="version" value="26" />
+        <parameter name="platform" value="iOS" />
+        <parameter name="device" value="iPhone 17" />
+        <classes>
+            <class name="com.icabbi.passenger.app.tests.BookingTest"></class>
+        </classes>
+    </test>
+</suite>

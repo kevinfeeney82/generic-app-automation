@@ -1,0 +1,6 @@
+/target/
+/.idea/
+/capabilities/
+/logs/
+/node_modules/
+/src/test/java/com/icabbi/passenger/app/apps/
